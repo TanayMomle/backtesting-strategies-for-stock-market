@@ -1,0 +1,351 @@
+strategy,from,to,monkeys
+Momentum,-0.0804104,-0.0663758,1
+Momentum,-0.0663758,-0.0523412,1
+Momentum,-0.0523412,-0.0383066,2
+Momentum,-0.0383066,-0.024272,3
+Momentum,-0.024272,-0.0102374,7
+Momentum,-0.0102374,0.0037972,9
+Momentum,0.0037972,0.0178318,16
+Momentum,0.0178318,0.0318664,13
+Momentum,0.0318664,0.045901,27
+Momentum,0.045901,0.0599356,35
+Momentum,0.0599356,0.0739702,49
+Momentum,0.0739702,0.0880048,89
+Momentum,0.0880048,0.102039,120
+Momentum,0.102039,0.116074,151
+Momentum,0.116074,0.130109,200
+Momentum,0.130109,0.144143,260
+Momentum,0.144143,0.158178,288
+Momentum,0.158178,0.172212,365
+Momentum,0.172212,0.186247,410
+Momentum,0.186247,0.200282,489
+Momentum,0.200282,0.214316,562
+Momentum,0.214316,0.228351,589
+Momentum,0.228351,0.242385,617
+Momentum,0.242385,0.25642,649
+Momentum,0.25642,0.270454,644
+Momentum,0.270454,0.284489,636
+Momentum,0.284489,0.298524,602
+Momentum,0.298524,0.312558,518
+Momentum,0.312558,0.326593,513
+Momentum,0.326593,0.340627,416
+Momentum,0.340627,0.354662,361
+Momentum,0.354662,0.368697,310
+Momentum,0.368697,0.382731,279
+Momentum,0.382731,0.396766,199
+Momentum,0.396766,0.4108,160
+Momentum,0.4108,0.424835,116
+Momentum,0.424835,0.43887,91
+Momentum,0.43887,0.452904,71
+Momentum,0.452904,0.466939,65
+Momentum,0.466939,0.480973,20
+Momentum,0.480973,0.495008,14
+Momentum,0.495008,0.509043,12
+Momentum,0.509043,0.523077,8
+Momentum,0.523077,0.537112,4
+Momentum,0.537112,0.551146,2
+Momentum,0.551146,0.565181,3
+Momentum,0.565181,0.579216,1
+Momentum,0.579216,0.59325,0
+Momentum,0.59325,0.607285,2
+Momentum,0.607285,0.621319,1
+Low volatility,-0.0273042,-0.0146418,3
+Low volatility,-0.0146418,-0.00197941,2
+Low volatility,-0.00197941,0.010683,2
+Low volatility,0.010683,0.0233454,3
+Low volatility,0.0233454,0.0360077,10
+Low volatility,0.0360077,0.0486701,10
+Low volatility,0.0486701,0.0613325,19
+Low volatility,0.0613325,0.0739949,13
+Low volatility,0.0739949,0.0866573,28
+Low volatility,0.0866573,0.0993197,48
+Low volatility,0.0993197,0.111982,58
+Low volatility,0.111982,0.124644,66
+Low volatility,0.124644,0.137307,111
+Low volatility,0.137307,0.149969,162
+Low volatility,0.149969,0.162632,143
+Low volatility,0.162632,0.175294,231
+Low volatility,0.175294,0.187956,238
+Low volatility,0.187956,0.200619,302
+Low volatility,0.200619,0.213281,352
+Low volatility,0.213281,0.225943,417
+Low volatility,0.225943,0.238606,460
+Low volatility,0.238606,0.251268,483
+Low volatility,0.251268,0.263931,553
+Low volatility,0.263931,0.276593,534
+Low volatility,0.276593,0.289255,617
+Low volatility,0.289255,0.301918,534
+Low volatility,0.301918,0.31458,559
+Low volatility,0.31458,0.327243,551
+Low volatility,0.327243,0.339905,498
+Low volatility,0.339905,0.352567,494
+Low volatility,0.352567,0.36523,411
+Low volatility,0.36523,0.377892,402
+Low volatility,0.377892,0.390554,317
+Low volatility,0.390554,0.403217,278
+Low volatility,0.403217,0.415879,245
+Low volatility,0.415879,0.428542,205
+Low volatility,0.428542,0.441204,157
+Low volatility,0.441204,0.453866,125
+Low volatility,0.453866,0.466529,93
+Low volatility,0.466529,0.479191,70
+Low volatility,0.479191,0.491854,49
+Low volatility,0.491854,0.504516,38
+Low volatility,0.504516,0.517178,31
+Low volatility,0.517178,0.529841,26
+Low volatility,0.529841,0.542503,19
+Low volatility,0.542503,0.555165,13
+Low volatility,0.555165,0.567828,12
+Low volatility,0.567828,0.58049,3
+Low volatility,0.58049,0.593153,3
+Low volatility,0.593153,0.605815,2
+Buy the dip,-0.221175,-0.208467,1
+Buy the dip,-0.208467,-0.195759,1
+Buy the dip,-0.195759,-0.18305,2
+Buy the dip,-0.18305,-0.170342,5
+Buy the dip,-0.170342,-0.157634,4
+Buy the dip,-0.157634,-0.144925,7
+Buy the dip,-0.144925,-0.132217,5
+Buy the dip,-0.132217,-0.119509,13
+Buy the dip,-0.119509,-0.1068,18
+Buy the dip,-0.1068,-0.0940919,32
+Buy the dip,-0.0940919,-0.0813836,59
+Buy the dip,-0.0813836,-0.0686752,86
+Buy the dip,-0.0686752,-0.0559669,82
+Buy the dip,-0.0559669,-0.0432586,127
+Buy the dip,-0.0432586,-0.0305502,124
+Buy the dip,-0.0305502,-0.0178419,186
+Buy the dip,-0.0178419,-0.00513354,217
+Buy the dip,-0.00513354,0.0075748,254
+Buy the dip,0.0075748,0.0202831,270
+Buy the dip,0.0202831,0.0329915,338
+Buy the dip,0.0329915,0.0456998,366
+Buy the dip,0.0456998,0.0584082,450
+Buy the dip,0.0584082,0.0711165,461
+Buy the dip,0.0711165,0.0838248,477
+Buy the dip,0.0838248,0.0965332,501
+Buy the dip,0.0965332,0.109242,553
+Buy the dip,0.109242,0.12195,519
+Buy the dip,0.12195,0.134658,583
+Buy the dip,0.134658,0.147367,492
+Buy the dip,0.147367,0.160075,527
+Buy the dip,0.160075,0.172783,502
+Buy the dip,0.172783,0.185492,433
+Buy the dip,0.185492,0.1982,415
+Buy the dip,0.1982,0.210908,342
+Buy the dip,0.210908,0.223617,299
+Buy the dip,0.223617,0.236325,285
+Buy the dip,0.236325,0.249033,215
+Buy the dip,0.249033,0.261742,178
+Buy the dip,0.261742,0.27445,132
+Buy the dip,0.27445,0.287158,126
+Buy the dip,0.287158,0.299867,98
+Buy the dip,0.299867,0.312575,69
+Buy the dip,0.312575,0.325283,51
+Buy the dip,0.325283,0.337992,33
+Buy the dip,0.337992,0.3507,23
+Buy the dip,0.3507,0.363408,13
+Buy the dip,0.363408,0.376117,9
+Buy the dip,0.376117,0.388825,10
+Buy the dip,0.388825,0.401533,3
+Buy the dip,0.401533,0.414242,4
+Logistic regression,-0.136323,-0.122488,1
+Logistic regression,-0.122488,-0.108652,1
+Logistic regression,-0.108652,-0.094817,1
+Logistic regression,-0.094817,-0.0809815,2
+Logistic regression,-0.0809815,-0.067146,6
+Logistic regression,-0.067146,-0.0533106,5
+Logistic regression,-0.0533106,-0.0394751,9
+Logistic regression,-0.0394751,-0.0256396,12
+Logistic regression,-0.0256396,-0.0118041,9
+Logistic regression,-0.0118041,0.00203135,30
+Logistic regression,0.00203135,0.0158668,34
+Logistic regression,0.0158668,0.0297023,63
+Logistic regression,0.0297023,0.0435378,67
+Logistic regression,0.0435378,0.0573733,101
+Logistic regression,0.0573733,0.0712087,128
+Logistic regression,0.0712087,0.0850442,190
+Logistic regression,0.0850442,0.0988797,216
+Logistic regression,0.0988797,0.112715,307
+Logistic regression,0.112715,0.126551,335
+Logistic regression,0.126551,0.140386,379
+Logistic regression,0.140386,0.154222,487
+Logistic regression,0.154222,0.168057,502
+Logistic regression,0.168057,0.181893,512
+Logistic regression,0.181893,0.195728,611
+Logistic regression,0.195728,0.209563,629
+Logistic regression,0.209563,0.223399,622
+Logistic regression,0.223399,0.237234,639
+Logistic regression,0.237234,0.25107,570
+Logistic regression,0.25107,0.264905,580
+Logistic regression,0.264905,0.278741,506
+Logistic regression,0.278741,0.292576,417
+Logistic regression,0.292576,0.306412,421
+Logistic regression,0.306412,0.320247,375
+Logistic regression,0.320247,0.334083,297
+Logistic regression,0.334083,0.347918,229
+Logistic regression,0.347918,0.361754,202
+Logistic regression,0.361754,0.375589,134
+Logistic regression,0.375589,0.389425,116
+Logistic regression,0.389425,0.40326,73
+Logistic regression,0.40326,0.417096,60
+Logistic regression,0.417096,0.430931,41
+Logistic regression,0.430931,0.444767,25
+Logistic regression,0.444767,0.458602,18
+Logistic regression,0.458602,0.472438,13
+Logistic regression,0.472438,0.486273,5
+Logistic regression,0.486273,0.500108,7
+Logistic regression,0.500108,0.513944,2
+Logistic regression,0.513944,0.527779,2
+Logistic regression,0.527779,0.541615,7
+Logistic regression,0.541615,0.55545,2
+Random forest,-0.117955,-0.104319,1
+Random forest,-0.104319,-0.090683,3
+Random forest,-0.090683,-0.0770469,1
+Random forest,-0.0770469,-0.0634108,3
+Random forest,-0.0634108,-0.0497748,9
+Random forest,-0.0497748,-0.0361387,6
+Random forest,-0.0361387,-0.0225027,20
+Random forest,-0.0225027,-0.00886659,24
+Random forest,-0.00886659,0.00476947,30
+Random forest,0.00476947,0.0184055,50
+Random forest,0.0184055,0.0320416,67
+Random forest,0.0320416,0.0456777,107
+Random forest,0.0456777,0.0593137,111
+Random forest,0.0593137,0.0729498,156
+Random forest,0.0729498,0.0865859,197
+Random forest,0.0865859,0.100222,267
+Random forest,0.100222,0.113858,322
+Random forest,0.113858,0.127494,396
+Random forest,0.127494,0.14113,415
+Random forest,0.14113,0.154766,497
+Random forest,0.154766,0.168402,521
+Random forest,0.168402,0.182038,572
+Random forest,0.182038,0.195674,550
+Random forest,0.195674,0.20931,597
+Random forest,0.20931,0.222946,621
+Random forest,0.222946,0.236583,624
+Random forest,0.236583,0.250219,572
+Random forest,0.250219,0.263855,534
+Random forest,0.263855,0.277491,458
+Random forest,0.277491,0.291127,437
+Random forest,0.291127,0.304763,376
+Random forest,0.304763,0.318399,335
+Random forest,0.318399,0.332035,258
+Random forest,0.332035,0.345671,227
+Random forest,0.345671,0.359307,159
+Random forest,0.359307,0.372943,137
+Random forest,0.372943,0.386579,116
+Random forest,0.386579,0.400215,69
+Random forest,0.400215,0.413851,51
+Random forest,0.413851,0.427487,30
+Random forest,0.427487,0.441124,15
+Random forest,0.441124,0.45476,23
+Random forest,0.45476,0.468396,16
+Random forest,0.468396,0.482032,6
+Random forest,0.482032,0.495668,7
+Random forest,0.495668,0.509304,3
+Random forest,0.509304,0.52294,1
+Random forest,0.52294,0.536576,1
+Random forest,0.536576,0.550212,1
+Random forest,0.550212,0.563848,1
+Gradient boosting,-0.13549,-0.122399,2
+Gradient boosting,-0.122399,-0.109308,3
+Gradient boosting,-0.109308,-0.0962169,2
+Gradient boosting,-0.0962169,-0.0831257,5
+Gradient boosting,-0.0831257,-0.0700345,10
+Gradient boosting,-0.0700345,-0.0569434,10
+Gradient boosting,-0.0569434,-0.0438522,14
+Gradient boosting,-0.0438522,-0.030761,32
+Gradient boosting,-0.030761,-0.0176698,32
+Gradient boosting,-0.0176698,-0.00457864,40
+Gradient boosting,-0.00457864,0.00851254,53
+Gradient boosting,0.00851254,0.0216037,78
+Gradient boosting,0.0216037,0.0346949,111
+Gradient boosting,0.0346949,0.0477861,167
+Gradient boosting,0.0477861,0.0608773,189
+Gradient boosting,0.0608773,0.0739684,222
+Gradient boosting,0.0739684,0.0870596,273
+Gradient boosting,0.0870596,0.100151,303
+Gradient boosting,0.100151,0.113242,386
+Gradient boosting,0.113242,0.126333,436
+Gradient boosting,0.126333,0.139424,489
+Gradient boosting,0.139424,0.152516,526
+Gradient boosting,0.152516,0.165607,561
+Gradient boosting,0.165607,0.178698,558
+Gradient boosting,0.178698,0.191789,597
+Gradient boosting,0.191789,0.20488,600
+Gradient boosting,0.20488,0.217971,536
+Gradient boosting,0.217971,0.231063,530
+Gradient boosting,0.231063,0.244154,531
+Gradient boosting,0.244154,0.257245,496
+Gradient boosting,0.257245,0.270336,441
+Gradient boosting,0.270336,0.283427,353
+Gradient boosting,0.283427,0.296518,316
+Gradient boosting,0.296518,0.30961,246
+Gradient boosting,0.30961,0.322701,217
+Gradient boosting,0.322701,0.335792,172
+Gradient boosting,0.335792,0.348883,113
+Gradient boosting,0.348883,0.361974,89
+Gradient boosting,0.361974,0.375066,76
+Gradient boosting,0.375066,0.388157,51
+Gradient boosting,0.388157,0.401248,42
+Gradient boosting,0.401248,0.414339,26
+Gradient boosting,0.414339,0.42743,24
+Gradient boosting,0.42743,0.440521,17
+Gradient boosting,0.440521,0.453613,3
+Gradient boosting,0.453613,0.466704,7
+Gradient boosting,0.466704,0.479795,7
+Gradient boosting,0.479795,0.492886,2
+Gradient boosting,0.492886,0.505977,2
+Gradient boosting,0.505977,0.519069,4
+Neural network,-0.114319,-0.101339,1
+Neural network,-0.101339,-0.0883579,1
+Neural network,-0.0883579,-0.0753773,1
+Neural network,-0.0753773,-0.0623967,1
+Neural network,-0.0623967,-0.049416,0
+Neural network,-0.049416,-0.0364354,5
+Neural network,-0.0364354,-0.0234548,5
+Neural network,-0.0234548,-0.0104742,8
+Neural network,-0.0104742,0.00250645,18
+Neural network,0.00250645,0.0154871,21
+Neural network,0.0154871,0.0284677,28
+Neural network,0.0284677,0.0414483,51
+Neural network,0.0414483,0.054429,65
+Neural network,0.054429,0.0674096,88
+Neural network,0.0674096,0.0803902,124
+Neural network,0.0803902,0.0933708,165
+Neural network,0.0933708,0.106351,166
+Neural network,0.106351,0.119332,252
+Neural network,0.119332,0.132313,274
+Neural network,0.132313,0.145293,322
+Neural network,0.145293,0.158274,383
+Neural network,0.158274,0.171255,435
+Neural network,0.171255,0.184235,456
+Neural network,0.184235,0.197216,528
+Neural network,0.197216,0.210196,509
+Neural network,0.210196,0.223177,612
+Neural network,0.223177,0.236158,573
+Neural network,0.236158,0.249138,598
+Neural network,0.249138,0.262119,554
+Neural network,0.262119,0.2751,557
+Neural network,0.2751,0.28808,519
+Neural network,0.28808,0.301061,482
+Neural network,0.301061,0.314041,384
+Neural network,0.314041,0.327022,368
+Neural network,0.327022,0.340003,311
+Neural network,0.340003,0.352983,267
+Neural network,0.352983,0.365964,181
+Neural network,0.365964,0.378945,198
+Neural network,0.378945,0.391925,156
+Neural network,0.391925,0.404906,92
+Neural network,0.404906,0.417886,65
+Neural network,0.417886,0.430867,52
+Neural network,0.430867,0.443848,41
+Neural network,0.443848,0.456828,29
+Neural network,0.456828,0.469809,18
+Neural network,0.469809,0.48279,9
+Neural network,0.48279,0.49577,7
+Neural network,0.49577,0.508751,12
+Neural network,0.508751,0.521731,3
+Neural network,0.521731,0.534712,5

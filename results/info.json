@@ -1,0 +1,17 @@
+{
+  "first_month": "January 2011",
+  "last_month": "November 2026",
+  "months": 191,
+  "monkeys": 10000,
+  "stocks_held": 10,
+  "missing_share": 0.03947643979057591,
+  "missing_companies": [
+    "Cairn India",
+    "Housing Development Finance Corporation",
+    "Infrastructure Development Finance",
+    "Jaiprakash Associates",
+    "Ranbaxy Laboratories",
+    "Reliance Capital",
+    "Sterlite Industries"
+  ]
+}

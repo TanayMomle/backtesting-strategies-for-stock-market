@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Yahoo allows personal use of its prices, so the downloads stay on this computer
+data/prices.csv
+data/volumes.csv

@@ -1,0 +1,113 @@
+model,year,auc,accuracy,version
+Logistic regression,2011,0.52137,0.501931,LogisticRegression(alpha=1)
+Logistic regression,2012,0.509335,0.516008,LogisticRegression(alpha=1000)
+Logistic regression,2013,0.59972,0.572222,LogisticRegression(alpha=1000)
+Logistic regression,2014,0.523848,0.510753,LogisticRegression(alpha=10)
+Logistic regression,2015,0.601455,0.576182,LogisticRegression(alpha=1000)
+Logistic regression,2016,0.464633,0.476027,LogisticRegression(alpha=1000)
+Logistic regression,2017,0.509016,0.508503,LogisticRegression(alpha=1000)
+Logistic regression,2018,0.59206,0.562925,LogisticRegression(alpha=10)
+Logistic regression,2019,0.543889,0.534014,LogisticRegression(alpha=1)
+Logistic regression,2020,0.489896,0.506803,LogisticRegression(alpha=1)
+Logistic regression,2021,0.524259,0.532313,LogisticRegression(alpha=1)
+Logistic regression,2022,0.487998,0.496599,LogisticRegression(alpha=1)
+Logistic regression,2023,0.553322,0.532884,LogisticRegression(alpha=100)
+Logistic regression,2024,0.513811,0.521667,LogisticRegression(alpha=1)
+Logistic regression,2025,0.4958,0.463333,LogisticRegression(alpha=1)
+Logistic regression,2026,0.48755,0.503636,LogisticRegression(alpha=1000)
+Random forest,2011,0.527723,0.517375,"RandomForestClassifier(max_depth=8, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2012,0.506483,0.506591,"RandomForestClassifier(max_depth=2, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2013,0.595191,0.562963,"RandomForestClassifier(max_depth=2, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2014,0.540081,0.512545,"RandomForestClassifier(max_depth=4, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2015,0.590732,0.574431,"RandomForestClassifier(max_depth=2, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2016,0.46821,0.482877,"RandomForestClassifier(max_depth=2, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2017,0.533773,0.515306,"RandomForestClassifier(max_depth=8, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2018,0.565891,0.52381,"RandomForestClassifier(max_depth=8, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2019,0.541169,0.506803,"RandomForestClassifier(max_depth=4, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2020,0.474398,0.47619,"RandomForestClassifier(max_depth=4, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2021,0.505197,0.506803,"RandomForestClassifier(max_depth=8, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2022,0.51265,0.5,"RandomForestClassifier(max_depth=8, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2023,0.546985,0.532884,"RandomForestClassifier(max_depth=8, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2024,0.488722,0.486667,"RandomForestClassifier(max_depth=8, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2025,0.486611,0.478333,"RandomForestClassifier(max_depth=4, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Random forest,2026,0.474248,0.470909,"RandomForestClassifier(max_depth=2, min_samples_leaf=50, n_estimators=300,
+                       n_jobs=-1, random_state=0)"
+Gradient boosting,2011,0.523324,0.532819,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=4,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2012,0.512974,0.516008,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=1,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2013,0.586044,0.575926,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=2,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2014,0.547272,0.530466,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=1,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2015,0.575567,0.562172,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=1,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2016,0.463096,0.469178,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=1,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2017,0.511632,0.491497,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=4,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2018,0.542269,0.532313,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=4,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2019,0.54956,0.532313,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=1,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2020,0.478328,0.488095,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=1,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2021,0.510538,0.5,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=4,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2022,0.515995,0.517007,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=4,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2023,0.547941,0.537943,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=2,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2024,0.505811,0.52,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=1,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2025,0.503511,0.518333,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=1,
+                               min_samples_leaf=50, random_state=0)"
+Gradient boosting,2026,0.490486,0.501818,"HistGradientBoostingClassifier(learning_rate=0.05, max_depth=1,
+                               min_samples_leaf=50, random_state=0)"
+Neural network,2011,0.559025,0.554054,"MLPClassifier(alpha=0.1, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2012,0.479415,0.47646,"MLPClassifier(alpha=10, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2013,0.564833,0.52963,"MLPClassifier(alpha=10, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2014,0.564552,0.548387,"MLPClassifier(alpha=10, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2015,0.582352,0.558669,"MLPClassifier(alpha=10, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2016,0.466744,0.47089,"MLPClassifier(alpha=10, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2017,0.512431,0.522109,"MLPClassifier(alpha=10, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2018,0.578958,0.557823,"MLPClassifier(alpha=10, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2019,0.540775,0.539116,"MLPClassifier(alpha=1, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2020,0.484769,0.489796,"MLPClassifier(alpha=0.1, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2021,0.481725,0.486395,"MLPClassifier(alpha=0.1, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2022,0.511308,0.530612,"MLPClassifier(alpha=0.1, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2023,0.537486,0.524452,"MLPClassifier(alpha=0.1, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2024,0.500267,0.513333,"MLPClassifier(alpha=0.1, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2025,0.463422,0.455,"MLPClassifier(alpha=0.1, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"
+Neural network,2026,0.456225,0.458182,"MLPClassifier(alpha=10, early_stopping=True, hidden_layer_sizes=(16,),
+              max_iter=500, random_state=0)"

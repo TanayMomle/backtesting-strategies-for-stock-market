@@ -1,0 +1,5 @@
+mistake,strategy,honest,with_mistake
+Used today's list of companies,Hold everything,0.116308,0.195756
+Used today's list of companies,Momentum,0.106717,0.223996
+Tested on the training months,Random forest,0.112987,0.423253
+Left out the costs,Buy the dip,0.139765,0.187684

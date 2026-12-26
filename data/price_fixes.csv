@@ -1,0 +1,15 @@
+ticker,first_day,last_day,fix,reason
+RCOM,2003-01-01,2006-03-05,delete,Prices from before the company was listed on 6 March 2006
+LT,2006-09-27,2006-09-27,delete,Bonus shares counted one day early
+DABUR,2007-01-25,2007-01-25,delete,Bonus shares counted one day early
+NIFTYBEES,2019-12-19,2019-12-20,delete,The fund split 1 unit into 10 and Yahoo has two days at the wrong scale
+RELIANCE,2006-01-18,2006-01-18,rescale,Four businesses became separate companies
+ABB,2007-06-28,2007-06-28,rescale,Share split counted twice in the older prices
+BAJAJHLDNG,2008-03-14,2008-03-14,rescale,Bajaj Auto split into separate companies
+GRASIM,2010-05-26,2010-05-26,rescale,Cement business moved to another company (date read from the price drop)
+WIPRO,2013-04-09,2013-04-09,rescale,Non-IT businesses moved to a private company
+ADANIENT,2015-06-03,2015-06-03,rescale,Ports and power and transmission became separate holdings
+ITC,2025-01-06,2025-01-06,rescale,ITC Hotels became a separate company
+TMPV,2025-10-14,2025-10-14,rescale,Tata Motors split into car and truck companies
+HINDUNILVR,2025-12-05,2025-12-05,rescale,Kwality Wall's became a separate company
+TRENT,2026-01-01,2026-01-01,rescale,Yahoo applied the June 2026 bonus only from 1 January onwards
